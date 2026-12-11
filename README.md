@@ -39,8 +39,8 @@ class About(Me):
 
 <div align="center" >
 
-<img src="https://github-readme-stats.vercel.app/api?username=MazenBadr128&show_icons=true&theme=nord" width="32.5%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MazenBadr128&layout=compact&theme=nord" width="32.5%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MazenBadr128&theme=nord_dark" width="32.5%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MazenBadr128&theme=nord_dark" width="32.5%">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=MazenBadr128&theme=nord" width="32.5%">
 
 <hr></hr>
