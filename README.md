@@ -1,4 +1,4 @@
-## Hi there 👋
+## hi Mazen👋
 
 <!--
 **MazenBadr128/MazenBadr128** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
