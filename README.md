@@ -57,7 +57,7 @@ class About(Me):
 - <img alt="GIF" src="https://github.com/SP-XD/SP-XD/blob/main/images/Developer.gif" width="25" /> &nbsp; I work in AI, and Python is where I spend most of my time. <br>
 - <img src="https://github.com/SP-XD/SP-XD/blob/main/images/hyperkitty.gif?raw=true" width="20" />&nbsp;&nbsp;&nbsp; I'm preparing content for YouTube, Instagram and Facebook. <br>
 - <img src="https://github.com/SP-XD/SP-XD/blob/main/images/message.gif?raw=true" width="25" />&nbsp;&nbsp; Ask me about AI, Python, or web basics. <br>
-- <img src="https://github.com/SP-XD/SP-XD/blob/main/images/letterbox.gif?raw=true" width="25" /> &nbsp; Find me on LinkedIn: [Mazen Badr](https://www.linkedin.com/in/YOUR-USERNAME)<br>
+- <img src="https://github.com/SP-XD/SP-XD/blob/main/images/letterbox.gif?raw=true" width="25" /> &nbsp; Find me on LinkedIn: [Mazen Badr](https://www.linkedin.com/in/mazen-badr-50b867455?utm_source=share_via&utm_content=profile&utm_medium=member_ios)<br>
 - &nbsp;&nbsp;<img src="https://github.com/SP-XD/SP-XD/blob/main/images/lightning.gif?raw=true" width="12" />&nbsp;&nbsp;&nbsp;&nbsp;Fun fact: Banging your head against a wall for one hour burns 150 calories.<br>
 
 <h2 align="center">GitHub stats</h2>
