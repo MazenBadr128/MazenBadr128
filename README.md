@@ -7,7 +7,7 @@
 
 <p>I build with Python and JavaScript, and I'm getting ready to share what I learn about AI with a wider audience.</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mazen_Badr-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mazen_Badr-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mazen-badr-50b867455?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
 [![YouTube](https://img.shields.io/badge/YouTube-Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@YOUR-CHANNEL)
 [![Instagram](https://img.shields.io/badge/Instagram-Profile-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/YOUR-USERNAME)
 [![Facebook](https://img.shields.io/badge/Facebook-Page-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/YOUR-PAGE) <br><br>
