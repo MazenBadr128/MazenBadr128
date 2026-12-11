@@ -3,7 +3,7 @@
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" alt="Hello Coders" width="60%"/> <br>
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace" width="40%"/><br>
 
-![Profile views](https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME&style=flat&color=orange&label=PROFILE+VIEWS)
+![Profile views](https://komarev.com/ghpvc/?username=MazenBadr128&style=flat&color=orange&label=PROFILE+VIEWS)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mazen_Badr-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-USERNAME)
 [![YouTube](https://img.shields.io/badge/YouTube-Channel-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@YOUR-CHANNEL)
 [![Instagram](https://img.shields.io/badge/Instagram-Profile-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/YOUR-USERNAME)
@@ -39,9 +39,9 @@ class About(Me):
 
 <div align="center" >
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=nord" width="32.5%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=nord" width="32.5%">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR-GITHUB-USERNAME&theme=nord" width="32.5%">
+<img src="https://github-readme-stats.vercel.app/api?username=MazenBadr128&show_icons=true&theme=nord" width="32.5%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MazenBadr128&layout=compact&theme=nord" width="32.5%">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=MazenBadr128&theme=nord" width="32.5%">
 
 <hr></hr>
 
